@@ -5,4 +5,4 @@ this project was created from local system.
 this is the sample second change.
 
 # 3rd change
-testing -u upstream
+testing -u upstream.
